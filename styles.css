@@ -407,9 +407,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var
 
 /* ── CV ─────────────────────────────────────── */
 .cv-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
-.cv-meta { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: -18px; }
-.cv-meta li { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--muted); font-size: 12.5px; }
-.cv-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.cv-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px; }
 .cv-visual { position: relative; justify-self: center; width: min(100%, 420px); perspective: 1200px; }
 .cv-stack span {
   position: absolute; inset: 0; border-radius: 14px; background: #e9e9ec; box-shadow: 0 30px 60px -30px rgba(0,0,0,.9);
