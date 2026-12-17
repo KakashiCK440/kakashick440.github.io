@@ -85,7 +85,7 @@ function apply() {
   btn.textContent = lang === 'ar' ? 'EN' : 'عربي';
   btn.setAttribute('aria-label', lang === 'ar' ? 'Switch language to English' : 'التبديل إلى العربية');
   const waText = lang === 'ar' ? 'مرحباً أحمد، اطّلعت على موقعك وأودّ التواصل معك.' : 'Hi Ahmed, I saw your portfolio and would like to talk.'
-  document.querySelectorAll('.wa-link').forEach((l) => { l.href = `https://wa.me/96871226102?text=${encodeURIComponent(waText)}` })
+  document.querySelectorAll('.wa-link').forEach((l) => { l.href = `https://api.whatsapp.com/send?phone=96871226102&text=${encodeURIComponent(waText)}` })
   document.title = lang === 'ar' ? 'أحمد هاشم — مهندس برمجيات' : 'Ahmed Hashim — Software Engineer';
 }
 btn.addEventListener('click', () => { lang = lang === 'ar' ? 'en' : 'ar'; localStorage.setItem('pf_lang', lang); apply(); });
