@@ -8,7 +8,7 @@ const AR = {
   h1_a: 'أبني الأنظمة',
   h1_b: 'التي <em>تُدار بها</em> الأعمال.',
   hero_sub: 'مهندس برمجيات — أنظمة محاسبة وتشغيل، وتطبيقات ويب عربية أولاً، وتطبيقات Flutter والأنظمة الخلفية وراءها. تصميمٌ وتأمينٌ واختبارٌ وإطلاقٌ من البداية حتى النهاية.',
-  cta_work: 'شاهد أعمالي', cta_email: 'راسلني',
+  cta_work: 'شاهد أعمالي', cta_email: 'راسلني', cta_cv: 'حمّل السيرة الذاتية', cta_wa: 'واتساب', wa_chat: 'كلّمني على واتساب',
   photo_tag: 'صلالة، عُمان',
   hero_lang: 'كل الواجهات بالعربية والإنجليزية، ومن اليمين لليسار من اليوم الأول',
   st_1: 'أنظمة صممتها وبنيتها', st_2: 'لغات في بوابة موظفين واحدة', st_3: 'اختبار آلي لقواعد البيانات', st_4: 'تقييم الوصولية في Lighthouse',
@@ -60,6 +60,7 @@ const AR_ARIA = {
   mock_store_aria: 'رسم توضيحي لبرنامج المخزن والطلبات ببيانات وهمية',
   mock_track_aria: 'رسم توضيحي لمربعات الكشف ومسارات التتبع',
   close: 'إغلاق',
+  wa_aria: 'تواصل على واتساب',
 };
 const MSG = { en: { copied: 'Email copied ✓', failed: 'Copy failed — select the address above' },
               ar: { copied: 'تم نسخ البريد ✓', failed: 'تعذّر النسخ — انسخ العنوان أعلاه' } };
@@ -80,6 +81,8 @@ function apply() {
   document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   btn.textContent = lang === 'ar' ? 'EN' : 'عربي';
   btn.setAttribute('aria-label', lang === 'ar' ? 'Switch language to English' : 'التبديل إلى العربية');
+  const waText = lang === 'ar' ? 'مرحباً أحمد، اطّلعت على موقعك وأودّ التواصل معك.' : 'Hi Ahmed, I saw your portfolio and would like to talk.'
+  document.querySelectorAll('.wa-link').forEach((l) => { l.href = `https://wa.me/96871226102?text=${encodeURIComponent(waText)}` })
   document.title = lang === 'ar' ? 'أحمد هاشم — مهندس برمجيات' : 'Ahmed Hashim — Software Engineer';
 }
 btn.addEventListener('click', () => { lang = lang === 'ar' ? 'en' : 'ar'; localStorage.setItem('pf_lang', lang); apply(); });
