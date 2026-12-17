@@ -3,7 +3,10 @@
 const AR = {
   skip: 'انتقل إلى المشاريع',
   brand: 'أحمد هاشم',
-  nav_work: 'أعمالي', nav_about: 'عني', nav_skills: 'المهارات', nav_contact: 'تواصل',
+  nav_work: 'أعمالي', nav_about: 'عني', nav_skills: 'المهارات', nav_cv: 'السيرة', nav_contact: 'تواصل',
+  cv_eyebrow: 'السيرة الذاتية', cv_title: 'سيرتي الذاتية في صفحة واحدة.',
+  cv_sub: 'المشاريع والمهارات والخبرة بتنسيق واضح يناسب أنظمة فرز السير الذاتية (ATS). اعرضها بالحجم الكامل، أو حمّلها بصيغة PDF.',
+  cv_m1: 'صفحة واحدة', cv_m2: 'متوافقة مع ATS', cv_m3: 'PDF · بالإنجليزية', cv_dl: 'حمّل السيرة الذاتية (PDF)', cv_view: 'اعرضها بالحجم الكامل',
   hero_pill: '<b>أحمد محمد هاشم</b> · متاح لوظائف هندسة البرمجيات',
   h1_a: 'أبني الأنظمة',
   h1_b: 'التي <em>تُدار بها</em> الأعمال.',
@@ -61,6 +64,7 @@ const AR_ARIA = {
   mock_track_aria: 'رسم توضيحي لمربعات الكشف ومسارات التتبع',
   close: 'إغلاق',
   wa_aria: 'تواصل على واتساب',
+  cv_aria: 'افتح السيرة الذاتية بالحجم الكامل',
 };
 const MSG = { en: { copied: 'Email copied ✓', failed: 'Copy failed — select the address above' },
               ar: { copied: 'تم نسخ البريد ✓', failed: 'تعذّر النسخ — انسخ العنوان أعلاه' } };
@@ -143,11 +147,11 @@ if (!reduce && matchMedia('(hover: hover)').matches) {
   });
 }
 
-// Screenshot lightbox.
+// Lightbox for screenshots and the CV (anything with data-full).
 const lb = document.getElementById('lightbox'), lbImg = lb.querySelector('img');
-document.querySelectorAll('.shot').forEach(s => s.addEventListener('click', () => {
-  const img = s.querySelector('img');
-  lbImg.src = s.dataset.full; lbImg.alt = img.alt; lb.showModal();
+document.querySelectorAll('[data-full]').forEach(s => s.addEventListener('click', () => {
+  lbImg.src = s.dataset.full; lbImg.alt = s.dataset.alt || s.querySelector('img')?.alt || '';
+  lb.classList.toggle('tall', s.dataset.full.includes('cv-')); lb.showModal();
 }));
 lb.querySelector('.lb-close').addEventListener('click', () => lb.close());
 lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
@@ -159,3 +163,15 @@ document.getElementById('copy-email').addEventListener('click', async e => {
   catch { toast.textContent = MSG[lang].failed; }
   clearTimeout(toast._t); toast._t = setTimeout(() => { toast.textContent = ''; }, 2600);
 });
+
+// CV paper: tilts toward the pointer (pointer devices, motion allowed).
+const paper = document.querySelector('.cv-paper');
+if (paper && !reduce && matchMedia('(hover: hover)').matches) {
+  paper.addEventListener('pointermove', e => {
+    const r = paper.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    paper.style.setProperty('--rx', `${(-y * 10).toFixed(2)}deg`);
+    paper.style.setProperty('--ry', `${(x * 12).toFixed(2)}deg`);
+  });
+  paper.addEventListener('pointerleave', () => { paper.style.removeProperty('--rx'); paper.style.removeProperty('--ry'); });
+}
