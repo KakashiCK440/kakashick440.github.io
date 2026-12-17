@@ -4,196 +4,307 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ahmed Hashim — Software Engineer</title>
-  <meta name="description" content="Ahmed Mohamed Hashim — Software engineer building production systems: Flutter, full-stack web, and backends. Salalah, Oman.">
+  <meta name="description" content="Ahmed Mohamed Hashim — software engineer building production systems end to end: accounting and operations platforms, Arabic-first web apps, Flutter and backends. Salalah, Oman.">
+  <meta name="theme-color" content="#0A0A0B">
+  <meta property="og:title" content="Ahmed Hashim — Software Engineer">
+  <meta property="og:description" content="Production systems, built end to end. Arabic-first web apps, Flutter and backends.">
+  <meta property="og:image" content="assets/ahmed.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2318181B'/><text x='50' y='68' font-size='52' font-family='monospace' fill='%23FAFAFA' text-anchor='middle'>A_</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230A0A0B'/><text x='50' y='66' font-size='46' font-weight='700' font-family='Arial' fill='%23D4FF3F' text-anchor='middle'>AH</text></svg>">
 </head>
 <body>
+  <a class="skip" href="#work" data-i18n="skip">Skip to projects</a>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="bg" aria-hidden="true">
+    <div class="orb orb-a"></div><div class="orb orb-b"></div><div class="grid-lines"></div><div class="grain"></div>
+  </div>
 
-  <nav class="nav">
-    <a class="nav-name mono" href="#top">ahmed.hashim<span class="cursor">_</span></a>
-    <div class="nav-actions">
-      <a class="nav-link mono" href="https://github.com/KakashiCK440" target="_blank" rel="noopener">github</a>
-      <a class="nav-link mono" href="#contact" data-i18n="nav_contact">contact</a>
-      <button class="lang-btn mono" id="lang-toggle" aria-label="Switch language">[ عربي ]</button>
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Ahmed Hashim — home">
+      <span class="mark">AH</span>
+      <span class="brand-name" data-i18n="brand">Ahmed Hashim</span>
+    </a>
+    <div class="nav-links">
+      <a href="#work" data-i18n="nav_work">Work</a>
+      <a href="#about" class="hide-sm" data-i18n="nav_about">About</a>
+      <a href="#skills" class="hide-sm" data-i18n="nav_skills">Skills</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+      <button class="lang-btn" id="lang-toggle" type="button" aria-label="Switch language to Arabic">عربي</button>
     </div>
   </nav>
 
+  <main>
   <!-- HERO -->
   <header class="hero" id="top">
-    <div class="hero-text reveal">
-      <p class="kicker mono">$ whoami</p>
-      <h1 data-i18n="hero_name">Ahmed Mohamed Hashim</h1>
-      <p class="hero-title" data-i18n="hero_title">Software Engineer — Flutter &amp; Full-Stack</p>
-      <p class="hero-sub" data-i18n="hero_sub">I build production systems end to end — mobile apps, web dashboards, and the backends behind them — and ship them to real users.</p>
-      <p class="hero-loc mono">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-        <span data-i18n="hero_loc">Salalah, Oman</span>
-      </p>
-      <div class="hero-cta">
-        <a class="btn btn-solid" href="#projects"><span data-i18n="cta_work">view projects</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    <div class="hero-text">
+      <p class="pill reveal"><span class="pulse"></span><span data-i18n="hero_pill"><b>Ahmed Mohamed Hashim</b> · open to engineering roles</span></p>
+      <h1 class="hero-h1">
+        <span class="line"><span class="w" data-i18n="h1_a">I build systems</span></span>
+        <span class="line"><span class="w" data-i18n="h1_b">businesses <em>run on.</em></span></span>
+      </h1>
+      <p class="hero-sub reveal" data-i18n="hero_sub">Software engineer — accounting and operations platforms, Arabic-first web apps, Flutter and the backends behind them. Designed, secured, tested and shipped end to end.</p>
+      <div class="hero-cta reveal">
+        <a class="btn btn-primary" href="#work"><span data-i18n="cta_work">See my work</span>
+          <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a>
-        <a class="btn btn-line" href="mailto:ahm452322@gmail.com" data-i18n="cta_email">email me</a>
+        <a class="btn btn-ghost" href="mailto:ahm452322@gmail.com" data-i18n="cta_email">Email me</a>
       </div>
+      <p class="hero-lang reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span data-i18n="hero_lang">Every interface in Arabic + English, right-to-left from day one</span></p>
     </div>
-    <div class="hero-photo reveal">
-      <div class="frame">
+
+    <div class="hero-visual reveal">
+      <div class="photo-card">
+        <div class="photo-ring" aria-hidden="true"></div>
         <img src="assets/ahmed.jpg" alt="Ahmed Mohamed Hashim" width="640" height="800">
+        <div class="photo-tag mono"><span class="pulse"></span><span data-i18n="photo_tag">Salalah, Oman</span></div>
       </div>
+      <span class="chip float f1 mono" aria-hidden="true">React · TypeScript</span>
+      <span class="chip float f2 mono" aria-hidden="true">PostgreSQL + RLS</span>
+      <span class="chip float f3 mono" aria-hidden="true">Flutter</span>
+      <span class="chip float f4 mono" aria-hidden="true">Supabase</span>
     </div>
+
+    <dl class="stats">
+      <div class="stat reveal"><dt><span class="count" data-to="6">6</span></dt><dd data-i18n="st_1">systems designed and built</dd></div>
+      <div class="stat reveal"><dt><span class="count" data-to="7">7</span></dt><dd data-i18n="st_2">languages in one staff portal</dd></div>
+      <div class="stat reveal"><dt><span class="count" data-to="500">500</span>+</dt><dd data-i18n="st_3">automated database checks</dd></div>
+      <div class="stat reveal"><dt><span class="count" data-to="100">100</span></dt><dd data-i18n="st_4">Lighthouse accessibility score</dd></div>
+    </dl>
   </header>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true" dir="ltr">
+    <div class="track mono">
+      <span>React 19</span><i></i><span>TypeScript</span><i></i><span>Supabase</span><i></i><span>PostgreSQL</span><i></i><span>Flutter</span><i></i><span>Dart</span><i></i><span>Python</span><i></i><span>FastAPI</span><i></i><span>Cloudflare Workers</span><i></i><span>Vite</span><i></i><span>Tailwind</span><i></i><span>Docker</span><i></i>
+      <span>React 19</span><i></i><span>TypeScript</span><i></i><span>Supabase</span><i></i><span>PostgreSQL</span><i></i><span>Flutter</span><i></i><span>Dart</span><i></i><span>Python</span><i></i><span>FastAPI</span><i></i><span>Cloudflare Workers</span><i></i><span>Vite</span><i></i><span>Tailwind</span><i></i><span>Docker</span><i></i>
+    </div>
+  </div>
+
+  <!-- WORK -->
+  <section class="section" id="work">
+    <div class="sec-head reveal">
+      <p class="eyebrow mono">01 — <span data-i18n="work_eyebrow">selected work</span></p>
+      <h2 data-i18n="work_title">Real systems, real users.</h2>
+      <p class="sec-sub" data-i18n="work_sub">Every project here was built for real people — companies, clients and communities — not for a tutorial.</p>
+    </div>
+
+    <div class="projects">
+
+      <!-- RED Accounting -->
+      <article class="proj reveal" style="--hue: 212, 255, 63">
+        <div class="proj-body">
+          <div class="proj-meta mono"><span class="idx">01</span><span class="status dev"><span class="dot"></span><span data-i18n="pill_wip">IN DEVELOPMENT</span></span></div>
+          <h3 data-i18n="p5_name">RED — Real-Estate Accounting System</h3>
+          <p data-i18n="p5_desc">A full double-entry accounting system for a property-management company in Oman: chart of accounts, buildings and units, tenants and owners, management commissions, journal posting, period closing and financial reports. Money is stored as exact integers in Omani baisa — never floating point — and every financial change runs through a database function that checks permissions and writes to an audit log that can never be edited or deleted.</p>
+          <ul class="facts">
+            <li data-i18n="p5_f1">Double-entry engine with balance checks</li>
+            <li data-i18n="p5_f2">Race-safe journal numbering</li>
+            <li data-i18n="p5_f3">Locked periods &amp; immutable audit log</li>
+          </ul>
+          <p class="stack mono">React 19 · TypeScript · Supabase · PostgreSQL · Cloudflare Workers · Playwright</p>
+          <p class="proj-note" data-i18n="p5_note">Private client repo — screenshots from the real app with fully fake sample data.</p>
+        </div>
+        <div class="proj-visual">
+          <div class="shots fan">
+            <button class="shot" type="button" data-full="assets/shots/red-acc-analytics.jpg"><img src="assets/shots/red-acc-analytics.jpg" alt="RED Accounting — yearly analytics (sample data)" width="1400" height="875" loading="lazy"></button>
+            <button class="shot" type="button" data-full="assets/shots/red-acc-income.jpg"><img src="assets/shots/red-acc-income.jpg" alt="RED Accounting — income statement (sample data)" width="1400" height="875" loading="lazy"></button>
+            <button class="shot" type="button" data-full="assets/shots/red-acc-trial.jpg"><img src="assets/shots/red-acc-trial.jpg" alt="RED Accounting — trial balance (sample data)" width="1400" height="875" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Matlob -->
+      <article class="proj reveal" style="--hue: 74, 222, 128">
+        <div class="proj-body">
+          <div class="proj-meta mono"><span class="idx">02</span><span class="status live"><span class="dot"></span><span data-i18n="pill_prod">IN PRODUCTION</span></span></div>
+          <h3 data-i18n="p1_name">Matlob — Operations Dashboard &amp; Staff Portal</h3>
+          <p data-i18n="p1_desc">The complete operations platform for a cleaning-services company: orders and contracts, multi-worker scheduling, driver routing with car-capacity monitoring, payments, refunds and financial reporting — plus a self-service staff portal in 7 languages where every worker and driver sees only their own schedule. Arabic-first, fully RTL, in daily use.</p>
+          <ul class="facts">
+            <li data-i18n="p1_f1">In daily production use</li>
+            <li data-i18n="p1_f2">7-language mobile staff portal (PWA)</li>
+            <li data-i18n="p1_f3">Scheduling, routing &amp; finance in one place</li>
+          </ul>
+          <p class="stack mono">JavaScript · Vite · Supabase · PostgreSQL · PWA</p>
+          <p class="proj-note" data-i18n="p1_note">Private production repo — happy to walk through the code in an interview.</p>
+        </div>
+        <div class="proj-visual">
+          <div class="shots fan">
+            <button class="shot" type="button" data-full="assets/shots/matlob-schedule.jpg"><img src="assets/shots/matlob-schedule.jpg" alt="Matlob schedule page" width="1400" height="712" loading="lazy"></button>
+            <button class="shot" type="button" data-full="assets/shots/matlob-financial.jpg"><img src="assets/shots/matlob-financial.jpg" alt="Matlob financial reports" width="1400" height="714" loading="lazy"></button>
+            <button class="shot phone" type="button" data-full="assets/shots/matlob-portal.jpg"><img src="assets/shots/matlob-portal.jpg" alt="Staff portal on mobile" width="719" height="1369" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+
+      <!-- RED Store -->
+      <article class="proj reveal" style="--hue: 251, 146, 60">
+        <div class="proj-body">
+          <div class="proj-meta mono"><span class="idx">03</span><span class="status dev"><span class="dot"></span><span data-i18n="pill_dev">CLIENT BUILD</span></span></div>
+          <h3 data-i18n="p6_name">RED — Building Store &amp; Maintenance Requests</h3>
+          <p data-i18n="p6_desc">An internal store and request platform for a portfolio of around 40 residential buildings. Building staff request supplies — new, replacement or external purchase — with photo evidence; approvals follow each role and building, approving reserves stock and issuing deducts it, and nobody can approve their own request. A maintenance tracker follows every job through five stages with photos, priorities and live updates, plus receipt PDFs and per-building reports.</p>
+          <ul class="facts">
+            <li data-i18n="p6_f1">Role- and building-scoped row-level security</li>
+            <li data-i18n="p6_f2">Stock reserved on approval, deducted on issue</li>
+            <li data-i18n="p6_f3">~500 workflow tests in the database</li>
+          </ul>
+          <p class="stack mono">React 19 · TypeScript · Tailwind 4 · shadcn/ui · Supabase · TanStack Query</p>
+          <p class="proj-note" data-i18n="p6_note">Private client repo — screenshots from the real app with fully fake sample data.</p>
+        </div>
+        <div class="proj-visual">
+          <div class="shots fan">
+            <button class="shot" type="button" data-full="assets/shots/red-store-maintenance.jpg"><img src="assets/shots/red-store-maintenance.jpg" alt="RED Store — maintenance job tracker (sample data)" width="1400" height="875" loading="lazy"></button>
+            <button class="shot" type="button" data-full="assets/shots/red-store-catalog.jpg"><img src="assets/shots/red-store-catalog.jpg" alt="RED Store — store catalogue (sample data)" width="1400" height="875" loading="lazy"></button>
+            <button class="shot" type="button" data-full="assets/shots/red-store-request.jpg"><img src="assets/shots/red-store-request.jpg" alt="RED Store — supply request (sample data)" width="1400" height="875" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Al-Taqwa -->
+      <article class="proj reveal" style="--hue: 56, 189, 248">
+        <div class="proj-body">
+          <div class="proj-meta mono"><span class="idx">04</span><span class="status live"><span class="dot"></span><span data-i18n="pill_live">LIVE</span></span></div>
+          <h3 data-i18n="p4_name">Al-Taqwa Training Institute — Bilingual Website</h3>
+          <p data-i18n="p4_desc">Arabic-first, fully RTL site for a licensed training institute in Salalah, built and shipped for a real client. Eight course pages generated from a single Python data source, a validated bilingual enquiry form, and complete SEO with schema.org structured data. Self-hosted images and fonts, a strict Content-Security-Policy, and 100/100 Lighthouse on accessibility, best practices and SEO.</p>
+          <ul class="facts">
+            <li data-i18n="p4_f1">100/100 Lighthouse (a11y, BP, SEO)</li>
+            <li data-i18n="p4_f2">Pages generated from one data source</li>
+            <li data-i18n="p4_f3">Zero third-party requests</li>
+          </ul>
+          <p class="stack mono">HTML · CSS · Vanilla JS · Python · Cloudflare Workers</p>
+          <a class="proj-link mono" href="https://altaqwa-institute.com" target="_blank" rel="noopener"><span data-i18n="p4_link">Visit the live site</span>
+            <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+        <div class="proj-visual">
+          <div class="shots fan">
+            <button class="shot" type="button" data-full="assets/shots/altaqwa-home.jpg"><img src="assets/shots/altaqwa-home.jpg" alt="Al-Taqwa Institute homepage" width="1400" height="714" loading="lazy"></button>
+            <button class="shot" type="button" data-full="assets/shots/altaqwa-catalog.jpg"><img src="assets/shots/altaqwa-catalog.jpg" alt="Course catalogue" width="1400" height="714" loading="lazy"></button>
+            <button class="shot" type="button" data-full="assets/shots/altaqwa-course.jpg"><img src="assets/shots/altaqwa-course.jpg" alt="Course detail page" width="1400" height="714" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Discord -->
+      <article class="proj reveal" style="--hue: 167, 139, 250">
+        <div class="proj-body">
+          <div class="proj-meta mono"><span class="idx">05</span><span class="status live"><span class="dot"></span><span data-i18n="pill_live">LIVE</span></span></div>
+          <h3 data-i18n="p2_name">Discord Guild Management Bot &amp; Web Dashboard</h3>
+          <p data-i18n="p2_desc">A multi-tenant Discord product serving multiple game guilds: war-event scheduling with automated polls and timezone-aware reminders, player profiles and leaderboards, and an integrated web dashboard with Discord OAuth2 login, signed sessions, rate limiting and subscription billing.</p>
+          <ul class="facts">
+            <li data-i18n="p2_f1">Multi-tenant, many guilds at once</li>
+            <li data-i18n="p2_f2">OAuth2 dashboard with signed sessions</li>
+            <li data-i18n="p2_f3">Subscription billing &amp; rate limiting</li>
+          </ul>
+          <p class="stack mono">Python · discord.py · aiohttp · PostgreSQL · OAuth2</p>
+          <p class="proj-note" data-i18n="p2_note">Private repo — built, deployed and operated solo.</p>
+        </div>
+        <div class="proj-visual">
+          <div class="shots fan two">
+            <button class="shot" type="button" data-full="assets/shots/bot-overview.jpg"><img src="assets/shots/bot-overview.jpg" alt="Guild bot dashboard overview" width="1400" height="714" loading="lazy"></button>
+            <button class="shot" type="button" data-full="assets/shots/bot-war.jpg"><img src="assets/shots/bot-war.jpg" alt="War participants management" width="1400" height="715" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Graduation -->
+      <article class="proj reveal" style="--hue: 244, 114, 182">
+        <div class="proj-body">
+          <div class="proj-meta mono"><span class="idx">06</span><span class="status grad"><span data-i18n="pill_grad">GRADUATION PROJECT</span></span></div>
+          <h3 data-i18n="p3_name">Real-Time Object Detection &amp; Tracking</h3>
+          <p data-i18n="p3_desc">Real-time multi-object detection and tracking: a YOLO + DeepSORT inference backend served over FastAPI (Dockerized, deployed on Fly.io), consumed by a Flutter mobile app — with stable track IDs and full XY path visualization.</p>
+          <ul class="facts">
+            <li data-i18n="p3_f1">Stable IDs across frames</li>
+            <li data-i18n="p3_f2">Dockerized inference API</li>
+            <li data-i18n="p3_f3">Flutter mobile client</li>
+          </ul>
+          <p class="stack mono">Python · YOLO · DeepSORT · FastAPI · Docker · Flutter</p>
+          <a class="proj-link mono" href="https://github.com/KakashiCK440/Graduation-project" target="_blank" rel="noopener"><span data-i18n="p3_link">View on GitHub</span>
+            <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+        <div class="proj-visual">
+          <div class="mock track-mock" dir="ltr" role="img" aria-label="Illustration of detection boxes and tracking paths" data-i18n-aria="mock_track_aria">
+            <div class="mock-bar"><i></i><i></i><i></i><span>live · 30 fps</span></div>
+            <svg viewBox="0 0 400 240" class="tracks">
+              <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.05)"/></pattern></defs>
+              <rect width="400" height="240" fill="url(#g)"/>
+              <path class="path p1" d="M30 200 C 90 170, 120 120, 170 110 S 250 70, 300 60"/>
+              <path class="path p2" d="M370 210 C 320 190, 300 160, 250 165 S 160 190, 110 150"/>
+              <g class="box b1"><rect x="270" y="30" width="62" height="62" rx="4"/><text x="270" y="22">ID 7 · person 0.94</text></g>
+              <g class="box b2"><rect x="76" y="120" width="72" height="56" rx="4"/><text x="76" y="112">ID 3 · car 0.89</text></g>
+            </svg>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
 
   <!-- ABOUT -->
   <section class="section" id="about">
-    <h2 class="sec reveal"><span class="mono sec-tag">01</span><span data-i18n="about_title">about</span></h2>
-    <p class="about-text reveal" data-i18n="about_body">
-      I'm a software engineer with a B.Sc. in Computer Science (MTI, 2025), based in Salalah, Oman.
-      What sets me apart as a junior engineer: I already run two systems in production with real daily
-      users — a complete business operations platform I built for the company I work at, and a
-      multi-tenant Discord product I designed, built, and deployed on my own. I care about the whole
-      picture: clean architecture, security done properly, Arabic-first interfaces, and software that
-      real people actually use every day.
-    </p>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="section" id="projects">
-    <h2 class="sec reveal"><span class="mono sec-tag">02</span><span data-i18n="proj_title">projects</span></h2>
-
-    <div class="projects">
-      <article class="proj reveal">
-        <div class="proj-top mono">
-          <span class="idx">/01</span>
-          <span class="status"><span class="dot"></span><span data-i18n="pill_prod">IN PRODUCTION</span></span>
+    <div class="about">
+      <div class="sec-head reveal">
+        <p class="eyebrow mono">02 — <span data-i18n="about_eyebrow">about</span></p>
+        <h2 data-i18n="about_title">Junior title, production habits.</h2>
+      </div>
+      <div class="about-body">
+        <p class="reveal" data-i18n="about_body">I'm a software engineer with a B.Sc. in Computer Science (MTI, 2025), based in Salalah, Oman. I already run systems in production with real daily users — an operations platform for the company I work at and a multi-tenant Discord product I built on my own — and I'm building full accounting and store systems for a real-estate company. I care about the whole picture: clean architecture, security done properly, Arabic-first interfaces, and software people actually use every day.</p>
+        <div class="principles">
+          <div class="pr reveal"><span class="pr-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><h4 data-i18n="pr1_t">Security in the database</h4><p data-i18n="pr1_d">Rules live on the server — row-level security and checked functions — never only in the browser.</p></div>
+          <div class="pr reveal"><span class="pr-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg></span><h4 data-i18n="pr2_t">Arabic-first, really</h4><p data-i18n="pr2_d">Right-to-left designed from day one, with English alongside — not a translation added at the end.</p></div>
+          <div class="pr reveal"><span class="pr-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><h4 data-i18n="pr3_t">Tested end to end</h4><p data-i18n="pr3_d">Database tests, browser tests and real-device checks before anything reaches users.</p></div>
         </div>
-        <h3 data-i18n="p1_name">Matlob Operations Dashboard &amp; Staff Portal</h3>
-        <p data-i18n="p1_desc">
-          Complete operations platform for a cleaning-services company: orders &amp; contracts,
-          multi-worker scheduling, driver routing with car-capacity monitoring, payments, refunds
-          and financial reporting — plus a self-service staff portal in 7 languages where every
-          worker and driver sees only their own schedule. Arabic-first, fully RTL, in daily use.
-        </p>
-        <p class="stack mono">JavaScript · Vite · Supabase · PostgreSQL · PWA</p>
-        <div class="shots">
-          <a href="assets/shots/matlob-schedule.jpg" target="_blank" rel="noopener"><img src="assets/shots/matlob-schedule.jpg" alt="Matlob schedule page" loading="lazy"></a>
-          <a href="assets/shots/matlob-financial.jpg" target="_blank" rel="noopener"><img src="assets/shots/matlob-financial.jpg" alt="Matlob financial reports" loading="lazy"></a>
-          <a href="assets/shots/matlob-portal.jpg" target="_blank" rel="noopener"><img src="assets/shots/matlob-portal.jpg" alt="Staff portal on mobile" loading="lazy"></a>
-        </div>
-        <p class="proj-note" data-i18n="p1_note">Private production repo — happy to walk through the code in an interview.</p>
-      </article>
-
-      <article class="proj reveal">
-        <div class="proj-top mono">
-          <span class="idx">/02</span>
-          <span class="status"><span class="dot"></span><span data-i18n="pill_live">LIVE</span></span>
-        </div>
-        <h3 data-i18n="p4_name">Al-Taqwa Training Institute — Bilingual Website</h3>
-        <p data-i18n="p4_desc">
-          Arabic-first, fully RTL site for a licensed training institute in Salalah, built and shipped
-          for a real client. Eight course pages generated from a single Python data source rather than
-          hand-maintained, a validated bilingual enquiry form wired to a mail service, and complete SEO
-          with schema.org structured data. Images and fonts self-hosted (no third-party requests),
-          strict Content-Security-Policy, and 100/100 Lighthouse on accessibility, best practices and SEO.
-        </p>
-        <p class="stack mono">HTML · CSS · Vanilla JS · Python · Cloudflare Workers</p>
-        <div class="shots">
-          <a href="assets/shots/altaqwa-home.jpg" target="_blank" rel="noopener"><img src="assets/shots/altaqwa-home.jpg" alt="Al-Taqwa Institute homepage" loading="lazy"></a>
-          <a href="assets/shots/altaqwa-catalog.jpg" target="_blank" rel="noopener"><img src="assets/shots/altaqwa-catalog.jpg" alt="Course catalogue" loading="lazy"></a>
-          <a href="assets/shots/altaqwa-course.jpg" target="_blank" rel="noopener"><img src="assets/shots/altaqwa-course.jpg" alt="Course detail page" loading="lazy"></a>
-        </div>
-        <a class="proj-link mono" href="https://altaqwa-institute.com" target="_blank" rel="noopener">
-          <span data-i18n="p4_link">visit the live site</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
-        </a>
-      </article>
-
-      <article class="proj reveal">
-        <div class="proj-top mono">
-          <span class="idx">/03</span>
-          <span class="status"><span class="dot"></span><span data-i18n="pill_live">LIVE</span></span>
-        </div>
-        <h3 data-i18n="p2_name">Discord Guild Management Bot &amp; Web Dashboard</h3>
-        <p data-i18n="p2_desc">
-          Multi-tenant Discord bot serving multiple game guilds: war-event scheduling with automated
-          polls and timezone-aware reminders, player profiles and leaderboards, and an integrated web
-          dashboard with Discord OAuth2 login, signed sessions, rate limiting and subscription billing.
-        </p>
-        <p class="stack mono">Python · discord.py · aiohttp · PostgreSQL · OAuth2</p>
-        <div class="shots two">
-          <a href="assets/shots/bot-overview.jpg" target="_blank" rel="noopener"><img src="assets/shots/bot-overview.jpg" alt="Guild bot dashboard overview" loading="lazy"></a>
-          <a href="assets/shots/bot-war.jpg" target="_blank" rel="noopener"><img src="assets/shots/bot-war.jpg" alt="War participants management" loading="lazy"></a>
-        </div>
-        <p class="proj-note" data-i18n="p2_note">Private repo — built, deployed and operated solo.</p>
-      </article>
-
-      <article class="proj reveal">
-        <div class="proj-top mono">
-          <span class="idx">/04</span>
-          <span class="status grad"><span data-i18n="pill_grad">GRADUATION PROJECT</span></span>
-        </div>
-        <h3 data-i18n="p3_name">Real-Time Object Detection &amp; Tracking</h3>
-        <p data-i18n="p3_desc">
-          Real-time multi-object detection and tracking: YOLO + DeepSORT inference backend served
-          over FastAPI (Dockerized, deployed on Fly.io), consumed by a Flutter mobile app — with
-          stable track IDs and full XY path visualization.
-        </p>
-        <p class="stack mono">Python · YOLO · DeepSORT · FastAPI · Flutter</p>
-        <a class="proj-link mono" href="https://github.com/KakashiCK440/Graduation-project" target="_blank" rel="noopener">
-          <span data-i18n="p3_link">view on github</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
-        </a>
-      </article>
+      </div>
     </div>
   </section>
 
   <!-- SKILLS -->
   <section class="section" id="skills">
-    <h2 class="sec reveal"><span class="mono sec-tag">03</span><span data-i18n="skills_title">skills</span></h2>
+    <div class="sec-head reveal">
+      <p class="eyebrow mono">03 — <span data-i18n="skills_eyebrow">toolbox</span></p>
+      <h2 data-i18n="skills_title">What I work with.</h2>
+    </div>
     <div class="skills">
-      <div class="skill-group reveal">
-        <h4 class="mono" data-i18n="sk_mobile">mobile</h4>
-        <ul><li>Flutter</li><li>Dart</li><li>Clean Architecture</li><li>Bloc · MVVM</li></ul>
-      </div>
-      <div class="skill-group reveal">
-        <h4 class="mono" data-i18n="sk_backend">backend</h4>
-        <ul><li>Python</li><li>FastAPI · Flask · aiohttp</li><li>PostgreSQL · Supabase</li><li>REST APIs</li></ul>
-      </div>
-      <div class="skill-group reveal">
-        <h4 class="mono" data-i18n="sk_web">web</h4>
-        <ul><li>JavaScript (ES modules)</li><li>Vite</li><li>HTML / CSS</li><li data-i18n="sk_rtl">RTL &amp; i18n</li></ul>
-      </div>
-      <div class="skill-group reveal">
-        <h4 class="mono" data-i18n="sk_other">tools</h4>
-        <ul><li>C++ · C# · SQL</li><li>Docker</li><li>Git</li><li>Koyeb · Fly.io</li></ul>
-      </div>
+      <div class="skill reveal"><h4 class="mono" data-i18n="sk_web">web</h4><ul><li>React 19 · TypeScript</li><li>Vite · Tailwind · shadcn/ui</li><li>TanStack Query</li><li data-i18n="sk_rtl">RTL &amp; i18n</li></ul></div>
+      <div class="skill reveal"><h4 class="mono" data-i18n="sk_backend">backend &amp; data</h4><ul><li>PostgreSQL · Supabase · RLS</li><li>Python · FastAPI · aiohttp</li><li>REST · OAuth2</li><li>SQL</li></ul></div>
+      <div class="skill reveal"><h4 class="mono" data-i18n="sk_mobile">mobile</h4><ul><li>Flutter · Dart</li><li>Clean Architecture</li><li>Bloc · MVVM</li><li>PWA</li></ul></div>
+      <div class="skill reveal"><h4 class="mono" data-i18n="sk_other">ship &amp; test</h4><ul><li>Cloudflare Workers · Fly.io · Koyeb</li><li>Docker · Git</li><li>Playwright · PGlite</li><li>C++ · C#</li></ul></div>
     </div>
   </section>
 
   <!-- CONTACT -->
   <section class="section contact" id="contact">
-    <p class="kicker mono">$ ping ahmed</p>
-    <h2 class="contact-big reveal" data-i18n="contact_title">Let's build something.</h2>
-    <p class="contact-sub reveal" data-i18n="contact_body">Open to software engineering roles and interesting projects.</p>
-    <div class="contact-links reveal">
-      <a class="btn btn-solid" href="mailto:ahm452322@gmail.com">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-        ahm452322@gmail.com
-      </a>
-      <a class="btn btn-line mono" href="https://github.com/KakashiCK440" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.14c0 .3.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-        github.com/KakashiCK440
-      </a>
+    <div class="contact-card reveal">
+      <p class="eyebrow mono">04 — <span data-i18n="contact_eyebrow">contact</span></p>
+      <h2 class="contact-big" data-i18n="contact_title">Let's build something <em>real.</em></h2>
+      <p class="contact-sub" data-i18n="contact_body">Open to software engineering roles and serious projects.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:ahm452322@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span dir="ltr">ahm452322@gmail.com</span>
+        </a>
+        <button class="btn btn-ghost" type="button" id="copy-email" data-email="ahm452322@gmail.com"><span data-i18n="copy">Copy email</span></button>
+        <a class="btn btn-ghost" href="https://github.com/KakashiCK440" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.14c0 .3.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+      <p class="toast mono" id="toast" role="status" aria-live="polite"></p>
     </div>
   </section>
+  </main>
 
   <footer class="footer mono">
     <span data-i18n="footer">© 2026 Ahmed Mohamed Hashim</span>
+    <a href="#top" data-i18n="to_top">Back to top ↑</a>
   </footer>
 
-  <script src="app.js?v=3"></script>
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot">
+    <button class="lb-close" type="button" aria-label="Close" data-i18n-aria="close">×</button>
+    <img alt="">
+  </dialog>
+
+  <script src="app.js?v=4"></script>
 </body>
 </html>
