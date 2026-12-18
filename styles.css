@@ -442,3 +442,12 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var
 .lightbox.tall img { max-height: 92vh; }
 @media (max-width: 960px) { .cv-wrap { grid-template-columns: 1fr; } .cv-visual { width: min(86%, 380px); } }
 @media (prefers-reduced-motion: reduce) { .cv-shine { display: none; } }
+
+/* ── CV viewer download + project anchors ───── */
+.proj { scroll-margin-top: 96px; }
+.lb-download { display: none; }
+.lightbox.tall { overflow: visible; }
+.lightbox.tall[open] { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.lightbox.tall img { max-height: calc(92vh - 74px); }
+.lightbox.tall .lb-download { display: inline-flex; }
+.lightbox.tall .lb-close { top: 10px; inset-inline-end: auto; right: 10px; left: auto; width: 38px; height: 38px; font-size: 21px; z-index: 2; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
